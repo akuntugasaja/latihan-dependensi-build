@@ -1,6 +1,6 @@
 {
   "name": "latihan-dependensi-build",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Latihan standar dependensi dan build",
   "main": "index.js",
   "scripts": {
@@ -10,9 +10,8 @@
     "lint": "node --check index.js"
   },
   "dependencies": {
-    "express": "4.18.2"
+    "express": "4.22.3"
   },
-  "devDependencies": {},
   "engines": {
     "node": ">=20.0.0"
   }
