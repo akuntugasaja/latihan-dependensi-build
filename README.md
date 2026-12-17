@@ -67,7 +67,7 @@ Buka `http://localhost:3000`.
 ## Standar yang Diterapkan
 
 1. **Lockfile di-commit** — `package-lock.json` tidak di-ignore.
-2. **Versi di-pin** — `express` memakai versi exact `4.18.2`, bukan range.
+2. **Versi di-pin** — `express` memakai versi exact `4.22.3`, bukan range.
 3. **Runtime di-pin** — `.nvmrc` berisi `20.11.1` dan dibaca CI melalui `node-version-file`.
 4. **Install reproducible** — `npm ci` dipakai di Dockerfile dan pipeline CI.
 5. **Audit keamanan** — `npm audit --audit-level=high` dijalankan otomatis di CI.
